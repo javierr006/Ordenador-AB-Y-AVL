@@ -1,0 +1,17 @@
+REPORTE DE ESTADISTICAS
+Cantidad de registros: 201
+
+LECTURA DEL ARCHIVO:
+Tiempo: 12,129 ms
+
+ARBOL BINARIO (BST):
+Tiempo: 2,850 ms
+Memoria: 0,000 MB
+
+ARBOL AVL:
+Tiempo: 2,741 ms
+Memoria: 0,000 MB
+
+CONCLUSION:
+El arbol AVL mantiene mejor rendimiento en grandes volúmenes
+debido a que se mantiene balanceado mediante rotaciones.
